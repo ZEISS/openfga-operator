@@ -10,7 +10,7 @@ require (
 	github.com/zeiss/pkg v0.2.4
 	k8s.io/api v0.37.4
 	k8s.io/apimachinery v0.37.4
-	k8s.io/client-go v0.37.2
+	k8s.io/client-go v0.37.4
 	sigs.k8s.io/controller-runtime v0.25.3
 	sigs.k8s.io/controller-tools v0.23.0
 )
